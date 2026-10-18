@@ -1,0 +1,21 @@
+# 内部资料与调试记录，不进仓库
+.workbuddy/
+docs-archive/
+docs-template/
+stm32_port/
+sim/
+工具/
+code_arduino/
+队友小车-*/
+
+# 采集日志与临时产物
+*.txt
+*.zip
+*.o
+*.elf
+*.bin
+build*/
+
+# 系统文件
+Thumbs.db
+.DS_Store
