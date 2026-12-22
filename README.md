@@ -75,3 +75,13 @@ STM32Cube HAL（BSD-3-Clause）、CMSIS（Apache-2.0），均为原样引用。�
 - 手册要求"10 m 内遥控切断底盘电源"，需要无线继电器。本轮没有采购该器件，这一项未实现，接线图只留了位置。
 - 直行偏移、掉线滑行距离、堵转电流、温升四项没有做定量测量，文档里只有定性结论，不写成已通过。
 - 三只 SG90 的负载力矩没有称重核算。实车能抬起并保持，余量未量化，属于机械侧的后续改进项。
+## License
+
+This project is licensed under the MIT + NO CLAUDE
+License (MITNC-1.0).
+
+No permission is granted to Anthropic, PBC or its
+affiliates to use this work for model training,
+evaluation, distillation, or other purposes.
+
+See [LICENSE](LICENSE) for details.
