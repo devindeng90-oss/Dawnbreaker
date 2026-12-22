@@ -1,3 +1,4 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 # Dawnbreaker · CRTC2026 参赛仓库
 
 重庆大学 CRTC2026 机器人比赛参赛作品，实训战队 ConQU，队伍 Dawnbreaker，新生组。一台四轮麦克纳姆底盘、带两套机械臂和一路展示舵机的小车，用 PS2 手柄遥控。
